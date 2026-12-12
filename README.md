@@ -36,9 +36,9 @@ OCR is not included in the File2MD 2.0 Windows installer.
 
 ## Install and use
 
-Download the installer directly: [File2MD 2.0.0 for Windows](https://github.com/<OWNER>/<REPOSITORY>/releases/latest/download/File2MD-2.0.0-Setup.exe).
+Download the installer directly: [File2MD 2.0.0 for Windows](https://github.com/AserSayyd2009/file2md/releases/latest/download/File2MD-2.0.0-Setup.exe).
 
-This direct download link works after you create a GitHub Release and attach `File2MD-2.0.0-Setup.exe` as a release asset. Replace `<OWNER>` and `<REPOSITORY>` in the link with your GitHub account and repository names. You can also browse the [GitHub Releases](https://github.com/<OWNER>/<REPOSITORY>/releases) page. The installer installs for the current Windows user and creates a Start menu shortcut. Python is not required on the user's computer.
+This direct download link works after you create a GitHub Release and attach `File2MD-2.0.0-Setup.exe` as a release asset. You can also browse the [GitHub Releases](https://github.com/AserSayyd2009/file2md/releases) page. The installer installs for the current Windows user and creates a Start menu shortcut. Python is not required on the user's computer.
 
 From source, launch the GUI with:
 
